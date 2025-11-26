@@ -1,0 +1,1 @@
+Projeto API de cadastro de usuario utilizando metodologia agil, neste projeto contem um cadastro de um usuario dentro do software utilizando banco de dados como principal meio de salvar o usuario. utilizei Java como a principal linguagem e framework springboot.
